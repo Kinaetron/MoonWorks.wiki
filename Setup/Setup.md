@@ -1,7 +1,7 @@
 # Setting Up Moonworks
 
 ## Windows Setup
-You'll want to setup a IDE to start working with Moonworks. You can go with either Visual Studio Code or Visual Studio 2022. I would suggest going with Visual Studio Code. It's light and cross platform. This document is going to assume you went with Visual Code.
+You'll want to setup a IDE to start working with Moonworks. You can go with either Visual Studio Code or Visual Studio 2022. I would suggest going with Visual Studio Code, it's light and cross platform. This document is going to assumes you're using Visual Studio Code.
 
 ### Visual Studio Code
 * Download it from [here](https://code.visualstudio.com/download).
@@ -10,7 +10,7 @@ You'll want to setup a IDE to start working with Moonworks. You can go with eith
 Now open up VSCode, hit Ctrl+Shift+X to go to the extensions view, then search for "C# Dev Kit". Install the kit from the marketplace and let it download. Once that's done you're ready to go.
 
 ## Git 
-I would highly suggest you use Git instead of downloading the code directly. Git allows you to cleanly update your version of Moonworks and generally makes code management easier. You can either use Git via a command line or you can download a Git GUI interface Github Desktop that allows you to use Git via a GUI.
+I would highly suggest you use Git instead of downloading the code directly. Git allows you to cleanly update your version of Moonworks and generally makes code management easier. You can either use Git via a command line or you can download Github Desktop a Git GUI Application.
 
 * Download Git [here](https://git-scm.com/downloads)
 * Download Github Desktop [here](https://desktop.github.com/download/)
@@ -22,7 +22,7 @@ Select somewhere you want to download Moonworks to, I would suggest somewhere th
 - Use this command for Git ```git clone --recursive https://github.com/MoonsideGames/MoonWorks```
 - For Github Desktop, go to file -> Clone repository copy in ```https://github.com/MoonsideGames/MoonWorks.git```
 
-So maybe you're wondering why Moonworks uses ```git clone --recursive``` instead of just ```git clone```. The reason is that Moonworks relies on a number of code libraries to work such as SDL3, in to make sure their sources are downloaded too you need use the use the recursive command to make sure it's downloaded too. Github Desktop does this for you automatically so it isn't needed there.
+So maybe you're wondering why Moonworks uses ```git clone --recursive``` instead of just ```git clone```. The reason is that Moonworks relies on a number of code libraries to work such as SDL3 and IRO, in order to make sure their sources are downloaded too you need use the use the recursive command. Github Desktop does this for you automatically so it isn't needed there.
 
 ## Download Native Libraries
 Moonworks uses several native libraries for various pieces of functionality, such as window management, input, and audio output.
