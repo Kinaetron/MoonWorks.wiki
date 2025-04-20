@@ -56,7 +56,7 @@ Rendering code goes here. I recommend structuring your codebase so that your Gam
 
 You might be wondering what alpha refers to. What if you set your game to update at 60 frames per second but one of your users has, for example, a 144Hz monitor? This will result in ugly stuttering as the game logic and rendering update out-of-step with each other. alpha gets filled in with a value between 0 and 1 which refers to a blending factor between the previous game state and current game state. This will allow you to linearly interpolate your position and rotation values between the two states to eliminate this stuttering.
 
-For a more in-depth explanation of this behavior, I recommend reading the Fix Your Timestep article.
+For a more in-depth explanation of this behavior, I recommend reading the [Fix Your Timestep article](https://gafferongames.com/post/fix_your_timestep/).
 
 ## Destroy
 
