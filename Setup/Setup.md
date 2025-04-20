@@ -94,7 +94,7 @@ public class ExampleGame : Game
     public ExampleGame(
         AppInfo appInfo,
         WindowCreateInfo windowCreateInfo,
-        FramePacingSettings framePacingSettings,
+        FramePacingSettings framePacingSettings
         ) : base(
             appInfo,
             windowCreateInfo,
