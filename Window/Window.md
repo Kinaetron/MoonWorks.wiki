@@ -29,7 +29,7 @@ You may specify a method to be called when the window size changes by calling ``
 Window.RegisterSizeChangeCallback(MySizeChangeCallback);
 ```
 
-```RelativeMode``` hides the mouse and does not update the position of the mouse while still returning movement deltas. This is ideal for creating FPS-style controls. To enable it, simply do:
+```RelativeMode``` hides the mouse and does not update the position of the mouse while still returning movement deltas. This is ideal for creating FPS-style controls. It also constrains the mouse position to the window and relative mouse motion will be reported even if the mouse is at the edge of the window. To enable it, simply do:
 
 ```
 Window.SetRelativeMouseMode(true);
