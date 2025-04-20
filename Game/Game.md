@@ -1,5 +1,3 @@
-# Game
-
 This class is your entry point into controlling your game. It manages the main game loop and subsystems. You should inherit this class and implement Update and Draw methods. Then instantiate your Game subclass from your Program.Main method and call the Run method.
 
 ```

@@ -1,5 +1,3 @@
-# Window
-
 Window management in MoonWorks is implemented using the [SDL3](https://www.libsdl.org/) library. All window management is handled through the Window class. A reference to this class named MainWindow is automatically created on startup and can be retrieved from your Game subclass.
 
 Your game is assumed to have a window and you must pass a WindowCreateInfo struct when creating your Game.
