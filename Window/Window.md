@@ -22,3 +22,14 @@ Note that if you change the screen resolution, it is your responsibility to mana
 You may specify a method to be called when the window size changes by calling ```RegisterSizeChangeCallback```.
 
 ```Window.RegisterSizeChangeCallback(MySizeChangeCallback);```
+
+```RelativeMode`` hides the mouse and does not update the position of the mouse while still returning movement deltas. This is ideal for creating FPS-style controls. To enable it, simply do:
+
+```
+Window.SetRelativeMouseMode(true);
+```
+
+or you can set it directly like this
+```
+Window.RelativeMouseMode = true;
+```
