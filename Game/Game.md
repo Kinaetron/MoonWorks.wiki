@@ -26,10 +26,10 @@ namespace MyProject
             // draw code here
         }
 
-		public override void OnDestroy()
-		{
-			// cleanup code here
-		}
+        public override void Destroy()
+        {
+            // cleanup code here
+        }
     }
 }
 
