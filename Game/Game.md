@@ -6,9 +6,10 @@ namespace MyProject
     public class MyGame : Game
     {
         public MyGame(
+            AppInfo appInfo,
             WindowCreateInfo windowCreateInfo,
-            PresentMode presentMode
-            int timestep,
+            FramePacingSettings framePacingSettings,
+            ShaderFormat format,
             bool debugMode
         ) : base(windowCreateInfo, presentMode, timestep, debugMode)
         {
@@ -36,13 +37,13 @@ namespace MyProject
 
 ## Initialization
 
-```WindowCreateInfo``` The parameters that will be used to create the MainWindow.
+```AppInfo``` Set the organization and title name of the game.
 
-```FrameLimiterSettings``` specifies your game's framerate cap. It can be set to any integer value, or uncapped.
+```WindowCreateInfo``` The parameters that will be used to create the MainWindow. This will be done into more details on the Window section of the wiki.
+
+```FrameLimiterSettings``` Specifies the frame pacing strategy of the Game's loop. It can set to either LatencyOptimized, Capped or Uncapped.
 
 ```availableShaderFormats``` Bitflags of which GPU backends to attempt to initialize.
-
-```timestep``` refers to units of frames-per-second. Passing a timestep of 60 means that your game's logic will always update with an exact timestep of (1/60).
 
 ```debugMode``` does what it sounds like, enables or disabled debug mode. If debug mode is on then the system will yell at you for doing bad graphics things, for release this should obviously be turned off.
 
