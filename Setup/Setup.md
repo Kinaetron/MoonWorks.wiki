@@ -49,7 +49,7 @@ Extract them to a **moonlibs** folder for later use.
  * If you're using only Visual Studio Code, you'll need to create a Solution file too.
 ```dotnet new sln -n YourProjectName```
 * Run this command which will add the Moonworks library to your Solution ```dotnet sln add *Rest of Path*/Moonworks/MoonWorks.csproj```
-* Run this command to reference Moonworks project in your Project ```dotnet add HelloGame.csproj reference *Rest of Path*/Moonworks/MoonWorks.csproj```
+* Run this command to reference Moonworks project in your Project ```dotnet add YourProjectName.csproj reference *Rest of Path*/Moonworks/MoonWorks.csproj```
 
 You'll also need to copy the native libraries you downloaded in the earlier step each time you build the project. You can do this opening up a text editor and copy the xml below. Take note that at each section where I wrote Rest of Path, you need to point it to the folder (**moonlibs**) where those native binaries are. Now save this file as CopyMoonlibs.targets in the same folder where the project is at the top level you should see a csproj / sln file in there.
 ```
