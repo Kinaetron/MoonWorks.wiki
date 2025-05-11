@@ -84,7 +84,7 @@ You'll also need to copy the native libraries you downloaded in the earlier step
 ```
 
 * Then open your project with this command ```code .```
-* Then open up your .csproj file and add ```<Import Project=".\CopyMoonlibs.targets" />``` just before ```</PropertyGroup>```
+* Then open up your .csproj file and add ```<Import Project=".\CopyMoonlibs.targets" />``` just after ```</PropertyGroup>```
 So now you should have a VSCode project open with a file called Program.cs. First make sure your project builds correctly. 
 * Press the Run and Debug button and that should just build and run
 
